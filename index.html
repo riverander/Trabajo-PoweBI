@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guía de Power BI</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background:#f4f6f9;
+            color:#333;
+            line-height:1.6;
+        }
+
+        header{
+            background: linear-gradient(135deg,#f2c811,#1f4e79);
+            color:white;
+            text-align:center;
+            padding:50px 20px;
+        }
+
+        header h1{
+            font-size:50px;
+            margin-bottom:15px;
+        }
+
+        header p{
+            font-size:20px;
+        }
+
+        nav{
+            background:#1f4e79;
+            padding:15px;
+            text-align:center;
+            position:sticky;
+            top:0;
+            z-index:1000;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:0 15px;
+            font-weight:bold;
+            transition:0.3s;
+        }
+
+        nav a:hover{
+            color:#f2c811;
+        }
+
+        .container{
+            width:90%;
+            max-width:1200px;
+            margin:auto;
+            padding:40px 0;
+        }
+
+        section{
+            background:white;
+            margin-bottom:30px;
+            border-radius:12px;
+            overflow:hidden;
+            box-shadow:0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        section img{
+            width:100%;
+            height:350px;
+            object-fit:cover;
+        }
+
+        .content{
+            padding:25px;
+        }
+
+        section h2{
+            color:#1f4e79;
+            margin-bottom:15px;
+            border-left:6px solid #f2c811;
+            padding-left:10px;
+        }
+
+        ul{
+            margin-left:20px;
+            margin-top:10px;
+        }
+
+        li{
+            margin-bottom:10px;
+        }
+
+        .cards{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+            gap:20px;
+            margin-top:20px;
+        }
+
+        .card{
+            background:#eef3f8;
+            padding:20px;
+            border-radius:10px;
+            transition:0.3s;
+        }
+
+        .card:hover{
+            transform:translateY(-5px);
+            background:#dbe8f5;
+        }
+
+        .card h3{
+            color:#1f4e79;
+            margin-bottom:10px;
+        }
+
+        table{
+            width:100%;
+            border-collapse:collapse;
+            margin-top:20px;
+        }
+
+        table th, table td{
+            border:1px solid #ccc;
+            padding:12px;
+            text-align:left;
+        }
+
+        table th{
+            background:#1f4e79;
+            color:white;
+        }
+
+        footer{
+            background: linear-gradient(135deg, #1f4e79, #0d2b45);
+            color:white;
+            text-align:center;
+            padding:35px 20px;
+            margin-top:40px;
+        }
+
+        footer h3{
+            color:#f2c811;
+            margin-bottom:10px;
+            font-size:24px;
+        }
+
+        footer p{
+            margin:5px 0;
+        }
+
+        @media(max-width:768px){
+
+            header h1{
+                font-size:35px;
+            }
+
+            nav a{
+                display:block;
+                margin:10px 0;
+            }
+
+            section img{
+                height:220px;
+            }
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+        <h1>Guía de Power BI</h1>
+        <p>Aprende sobre instalación, funcionalidades y ventajas de Power BI</p>
+    </header>
+
+    <nav>
+        <a href="#quees">¿Qué es?</a>
+        <a href="#instalacion">Instalación</a>
+        <a href="#caracteristicas">Características</a>
+        <a href="#funcionalidades">Funcionalidades</a>
+        <a href="#ventajas">Ventajas</a>
+    </nav>
+
+    <div class="container">
+
+        <section id="quees">
+
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1200&auto=format&fit=crop" alt="Power BI">
+
+            <div class="content">
+
+                <h2>¿Qué es Power BI?</h2>
+
+                <p>
+                    Power BI es una plataforma de análisis y visualización de datos desarrollada por Microsoft.
+                    Permite transformar información en reportes interactivos y dashboards dinámicos
+                    para apoyar la toma de decisiones empresariales.
+                </p>
+
+            </div>
+
+        </section>
+
+        <section id="instalacion">
+
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1200&auto=format&fit=crop" alt="Instalación Power BI">
+
+            <div class="content">
+
+                <h2>Forma de Instalar Power BI</h2>
+
+                <ol style="margin-left:20px; margin-top:15px;">
+
+                    <li>Ingresar al sitio oficial de Microsoft Power BI.</li>
+                    <li>Descargar Power BI Desktop.</li>
+                    <li>Ejecutar el instalador descargado.</li>
+                    <li>Aceptar términos y condiciones.</li>
+                    <li>Finalizar la instalación.</li>
+                    <li>Iniciar sesión con una cuenta Microsoft.</li>
+
+                </ol>
+
+            </div>
+
+        </section>
+
+        <section id="caracteristicas">
+
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=1200&auto=format&fit=crop" alt="Características">
+
+            <div class="content">
+
+                <h2>Principales Características</h2>
+
+                <div class="cards">
+
+                    <div class="card">
+                        <h3>Visualizaciones Dinámicas</h3>
+                        <p>
+                            Creación de gráficos interactivos y dashboards profesionales.
+                        </p>
+                    </div>
+
+                    <div class="card">
+                        <h3>Conexión de Datos</h3>
+                        <p>
+                            Integración con Excel, SQL Server, Oracle y múltiples fuentes.
+                        </p>
+                    </div>
+
+                    <div class="card">
+                        <h3>Actualización Automática</h3>
+                        <p>
+                            Permite actualizar datos en tiempo real.
+                        </p>
+                    </div>
+
+                    <div class="card">
+                        <h3>Seguridad</h3>
+                        <p>
+                            Control de acceso y protección de la información empresarial.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section id="funcionalidades">
+
+            <img src="https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?q=80&w=1200&auto=format&fit=crop" alt="Funcionalidades">
+
+            <div class="content">
+
+                <h2>Principales Funcionalidades</h2>
+
+                <ul>
+
+                    <li>Creación de dashboards interactivos.</li>
+                    <li>Transformación y limpieza de datos.</li>
+                    <li>Automatización de reportes.</li>
+                    <li>Integración con servicios en la nube.</li>
+                    <li>Publicación y compartición de informes.</li>
+                    <li>Análisis predictivo con inteligencia artificial.</li>
+                    <li>Monitoreo de indicadores empresariales.</li>
+
+                </ul>
+
+            </div>
+
+        </section>
+
+        <section id="ventajas">
+
+            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=1200&auto=format&fit=crop" alt="Ventajas y Desventajas">
+
+            <div class="content">
+
+                <h2>Ventajas y Desventajas</h2>
+
+                <table>
+
+                    <tr>
+                        <th>Ventajas</th>
+                        <th>Desventajas</th>
+                    </tr>
+
+                    <tr>
+                        <td>Interfaz intuitiva y fácil de usar.</td>
+                        <td>Algunas funciones requieren licencia Pro.</td>
+                    </tr>
+
+                    <tr>
+                        <td>Excelente integración con Microsoft.</td>
+                        <td>Puede consumir muchos recursos.</td>
+                    </tr>
+
+                    <tr>
+                        <td>Visualizaciones atractivas.</td>
+                        <td>Curva de aprendizaje en DAX.</td>
+                    </tr>
+
+                    <tr>
+                        <td>Actualización en tiempo real.</td>
+                        <td>Dependencia de internet para funciones cloud.</td>
+                    </tr>
+
+                    <tr>
+                        <td>Ideal para análisis empresarial.</td>
+                        <td>Limitaciones en la versión gratuita.</td>
+                    </tr>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </div>
+
+    <footer>
+
+        <h3>Guía de Power BI</h3>
+
+        <p>
+            Plataforma educativa enfocada en inteligencia de negocios y análisis de datos
+        </p>
+
+        <hr style="
+            width:60%;
+            margin:20px auto;
+            border:1px solid rgba(255,255,255,0.2);
+        ">
+
+        <p>
+            © 2026 Todos los derechos reservados
+        </p>
+
+        <p style="
+            margin-top:10px;
+            font-size:18px;
+        ">
+            Realizado por 
+            <strong style="color:#f2c811;">
+                Angie Caterine Medina Cruz
+            </strong>
+        </p>
+
+    </footer>
+
+</body>
+</html>
